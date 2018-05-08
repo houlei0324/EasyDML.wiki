@@ -5,5 +5,7 @@ Our experiments based on one dataset from [UCI Machine Learning Repository](http
 ## Environment
 On the cluster of BUAA-ACT, we test the performance of the distributed k-means using 4, 6, 8, 10, and 12 processors for comparing and proving the scalability of EasyDML. For each experiment, we use maximum iteration and the threshold as the termination condition, and run 5 times to get the average value of them.
 ## Results
+<img src="https://github.com/houlei0324/EasyDML/blob/master/img/kmeans-linear.png" width="40%" height="40%">  
+<img src="https://github.com/houlei0324/EasyDML/blob/master/img/kmeans-log.png" width="40%" height="40%">
 
-Figure 1 and figure 2 gives out the results of our experiments. According to the results,
+The results of experiments has been listed in [Google Doc](https://docs.google.com/spreadsheets/d/1XWOnhXe3j-JBuA8eRT0CXVs5AjOxExcQOeO_mk3WPfo/edit#gid=0).  Those figures above give out the results of our experiments. According to the results,
