@@ -1,4 +1,4 @@
-Welcome to the EasyDML wiki!
+Welcome to join in EasyDML!
 
 # Style
 EasyDML follows Google Python style.  
